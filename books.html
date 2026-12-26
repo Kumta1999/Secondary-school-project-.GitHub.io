@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Books (Form 1-4) - MSCE LIBRARY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo-area">
+      <img src="logo.png" alt="Logo" onerror="this.style.display='none'">
+      <span>MSCE LIBRARY</span>
+    </a>
+    <button class="menu-open-btn" onclick="toggleMenu()">☰ Menu</button>
+  </header>
+
+  <main class="main-container">
+    <div class="search-box">
+      <input type="text" id="subjectSearch" onkeyup="filterSubjects()" placeholder="🔍 Search subjects (e.g., Agriculture, Biology, English)...">
+    </div>
+
+    <div class="quick-tabs">
+      <a href="#form1">Form 1</a>
+      <a href="#form2">Form 2</a>
+      <a href="#form3">Form 3</a>
+      <a href="#form4">Form 4</a>
+    </div>
+
+    <!-- ================= FORM 1 ================= -->
+    <h2 class="section-title" id="form1">Form 1 Books</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h2>🔬 Sciences & Technical</h2>
+        <ul class="card-links">
+          <li><a href="#">Agriculture →</a></li>
+          <li><a href="#">Biology →</a></li>
+          <li><a href="#">Chemistry →</a></li>
+          <li><a href="#">Physics →</a></li>
+          <li><a href="#">Mathematics →</a></li>
+          <li><a href="#">Computer Studies →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🌍 Humanities</h2>
+        <ul class="card-links">
+          <li><a href="#">Geography →</a></li>
+          <li><a href="#">History →</a></li>
+          <li><a href="#">Social & Life Skills →</a></li>
+          <li><a href="#">Bible Knowledge →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🗣️ Languages</h2>
+        <ul class="card-links">
+          <li><a href="#">English →</a></li>
+          <li><a href="#">Chichewa →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= FORM 2 ================= -->
+    <h2 class="section-title" id="form2">Form 2 Books</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h2>🔬 Sciences & Technical</h2>
+        <ul class="card-links">
+          <li><a href="#">Agriculture →</a></li>
+          <li><a href="#">Biology →</a></li>
+          <li><a href="#">Chemistry →</a></li>
+          <li><a href="#">Physics →</a></li>
+          <li><a href="#">Mathematics →</a></li>
+          <li><a href="#">Computer Studies →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🌍 Humanities</h2>
+        <ul class="card-links">
+          <li><a href="#">Geography →</a></li>
+          <li><a href="#">History →</a></li>
+          <li><a href="#">Social & Life Skills →</a></li>
+          <li><a href="#">Bible Knowledge →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🗣️ Languages</h2>
+        <ul class="card-links">
+          <li><a href="#">English →</a></li>
+          <li><a href="#">Chichewa →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= FORM 3 ================= -->
+    <h2 class="section-title" id="form3">Form 3 Books</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h2>🔬 Sciences & Technical</h2>
+        <ul class="card-links">
+          <li><a href="#">Agriculture →</a></li>
+          <li><a href="books/bio-msce.pdf" target="_blank">Biology →</a></li>
+          <li><a href="#">Chemistry →</a></li>
+          <li><a href="#">Physics →</a></li>
+          <li><a href="#">Mathematics →</a></li>
+          <li><a href="#">Computer Studies →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🌍 Humanities</h2>
+        <ul class="card-links">
+          <li><a href="#">Geography →</a></li>
+          <li><a href="#">History →</a></li>
+          <li><a href="#">Social & Life Skills →</a></li>
+          <li><a href="#">Bible Knowledge →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🗣️ Languages</h2>
+        <ul class="card-links">
+          <li><a href="#">English →</a></li>
+          <li><a href="#">Chichewa →</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= FORM 4 ================= -->
+    <h2 class="section-title" id="form4">Form 4 Books</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h2>🔬 Sciences & Technical</h2>
+        <ul class="card-links">
+          <li><a href="#">Agriculture →</a></li>
+          <li><a href="#">Biology →</a></li>
+          <li><a href="#">Chemistry →</a></li>
+          <li><a href="#">Physics →</a></li>
+          <li><a href="#">Mathematics →</a></li>
+          <li><a href="#">Computer Studies →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🌍 Humanities</h2>
+        <ul class="card-links">
+          <li><a href="#">Geography →</a></li>
+          <li><a href="#">History →</a></li>
+          <li><a href="#">Social & Life Skills →</a></li>
+          <li><a href="#">Bible Knowledge →</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>🗣️ Languages</h2>
+        <ul class="card-links">
+          <li><a href="#">English →</a></li>
+          <li><a href="#">Chichewa →</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-header">
+      <span>Menu</span>
+      <button class="close-btn" onclick="toggleMenu()">✕</button>
+    </div>
+
+    <ul class="menu-list">
+      <li><a href="index.html"><span class="menu-label">🏠 Home</span></a></li>
+
+      <li>
+        <button class="dropdown-btn" onclick="toggleSubmenu(this)">
+          <span class="menu-label">📚 Study Books</span>
+          <span>⌄</span>
+        </button>
+        <ul class="submenu">
+          <li><a href="books.html#form1" onclick="toggleMenu()">Form 1</a></li>
+          <li><a href="books.html#form2" onclick="toggleMenu()">Form 2</a></li>
+          <li><a href="books.html#form3" onclick="toggleMenu()">Form 3</a></li>
+          <li><a href="books.html#form4" onclick="toggleMenu()">Form 4</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button class="dropdown-btn" onclick="toggleSubmenu(this)">
+          <span class="menu-label">📄 Examination Papers</span>
+          <span>⌄</span>
+        </button>
+        <ul class="submenu">
+          <li><a href="maneb-papers.html">MANEB Past Papers</a></li>
+          <li><a href="mock-papers.html">Mock Papers</a></li>
+          <li><a href="reports.html">Chief Examiner Reports</a></li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

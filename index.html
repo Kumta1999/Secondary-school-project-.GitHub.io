@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - MSCE LIBRARY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo-area">
+      <img src="logo.png" alt="Logo" onerror="this.style.display='none'">
+      <span>MSCE LIBRARY</span>
+    </a>
+    <button class="menu-open-btn" onclick="toggleMenu()">☰ Menu</button>
+  </header>
+
+  <main class="main-container">
+    <h1 class="section-title">Welcome to MSCE Library</h1>
+
+    <div class="cards-grid">
+      <!-- Books Card -->
+      <div class="card">
+        <h2>📚 Study Books (Form 1–4)</h2>
+        <p>Textbooks, pamphlets, and revision guides organized by class.</p>
+        <ul class="card-links">
+          <li><a href="books.html#form1">Form 1 Books →</a></li>
+          <li><a href="books.html#form2">Form 2 Books →</a></li>
+          <li><a href="books.html#form3">Form 3 Books →</a></li>
+          <li><a href="books.html#form4">Form 4 Books →</a></li>
+        </ul>
+      </div>
+
+      <!-- Examination Papers Card -->
+      <div class="card">
+        <h2>📄 Examination Papers</h2>
+        <p>Past examination papers, mock exams, and MANEB feedback.</p>
+        <ul class="card-links">
+          <li><a href="maneb-papers.html">MANEB Past Papers →</a></li>
+          <li><a href="mock-papers.html">Mock Papers →</a></li>
+          <li><a href="reports.html">Chief Examiner Reports →</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+
+  <aside class="side-menu" id="sideMenu">
+    <div class="menu-header">
+      <span>Menu</span>
+      <button class="close-btn" onclick="toggleMenu()">✕</button>
+    </div>
+
+    <ul class="menu-list">
+      <li><a href="index.html"><span class="menu-label">🏠 Home</span></a></li>
+
+      <li>
+        <button class="dropdown-btn" onclick="toggleSubmenu(this)">
+          <span class="menu-label">📚 Study Books</span>
+          <span>⌄</span>
+        </button>
+        <ul class="submenu">
+          <li><a href="books.html#form1" onclick="toggleMenu()">Form 1</a></li>
+          <li><a href="books.html#form2" onclick="toggleMenu()">Form 2</a></li>
+          <li><a href="books.html#form3" onclick="toggleMenu()">Form 3</a></li>
+          <li><a href="books.html#form4" onclick="toggleMenu()">Form 4</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <button class="dropdown-btn" onclick="toggleSubmenu(this)">
+          <span class="menu-label">📄 Examination Papers</span>
+          <span>⌄</span>
+        </button>
+        <ul class="submenu">
+          <li><a href="maneb-papers.html">MANEB Past Papers</a></li>
+          <li><a href="mock-papers.html">Mock Papers</a></li>
+          <li><a href="reports.html">Chief Examiner Reports</a></li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
